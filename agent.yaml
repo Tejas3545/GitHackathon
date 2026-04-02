@@ -3,8 +3,9 @@ name: githackathon
 version: 0.1.0
 description: Gitclaw agent for Githackathon
 model:
-  preferred: "openai:gpt-4o-mini"
-  fallback: []
+  preferred: "anthropic:claude-sonnet-4-5-20250929"
+  fallback:
+    - "google:gemini-2.0-flash"
 tools: [cli, read, write, memory]
 runtime:
   max_turns: 50
