@@ -1,0 +1,27 @@
+name: read
+description: Read file contents from the repository workspace.
+version: 1.0.0
+input_schema:
+  type: object
+  properties:
+    path:
+      type: string
+      description: Path to the file to read.
+    start_line:
+      type: integer
+      description: Optional starting line (1-based).
+    end_line:
+      type: integer
+      description: Optional ending line (1-based).
+  required: [path]
+output_schema:
+  type: object
+  properties:
+    content:
+      type: string
+    truncated:
+      type: boolean
+annotations:
+  requires_confirmation: false
+  read_only: true
+  cost: none

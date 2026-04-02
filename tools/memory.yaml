@@ -1,0 +1,32 @@
+name: memory
+description: Store and retrieve persistent working memory for the agent.
+version: 1.0.0
+input_schema:
+  type: object
+  properties:
+    action:
+      type: string
+      enum: [get, set, append, delete, list]
+      description: Memory operation to perform.
+    key:
+      type: string
+      description: Memory key or path.
+    value:
+      type: string
+      description: Value payload for write operations.
+  required: [action]
+output_schema:
+  type: object
+  properties:
+    ok:
+      type: boolean
+    value:
+      type: string
+    keys:
+      type: array
+      items:
+        type: string
+annotations:
+  requires_confirmation: false
+  read_only: false
+  cost: none

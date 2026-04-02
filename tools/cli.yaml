@@ -1,0 +1,29 @@
+name: cli
+description: Execute shell commands inside the repository workspace.
+version: 1.0.0
+input_schema:
+  type: object
+  properties:
+    command:
+      type: string
+      description: Shell command to execute.
+    working_directory:
+      type: string
+      description: Optional working directory relative to repository root.
+    timeout_seconds:
+      type: integer
+      description: Optional command timeout in seconds.
+  required: [command]
+output_schema:
+  type: object
+  properties:
+    stdout:
+      type: string
+    stderr:
+      type: string
+    exit_code:
+      type: integer
+annotations:
+  requires_confirmation: false
+  read_only: false
+  cost: none
