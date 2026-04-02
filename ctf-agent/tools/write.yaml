@@ -1,0 +1,27 @@
+name: write
+description: Create or update files in the repository workspace.
+version: 1.0.0
+input_schema:
+  type: object
+  properties:
+    path:
+      type: string
+      description: Path to the file to write.
+    content:
+      type: string
+      description: Full file content to write.
+    append:
+      type: boolean
+      description: Append content instead of replacing file.
+  required: [path, content]
+output_schema:
+  type: object
+  properties:
+    path:
+      type: string
+    bytes_written:
+      type: integer
+annotations:
+  requires_confirmation: false
+  read_only: false
+  cost: none

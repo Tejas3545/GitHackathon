@@ -1,0 +1,20 @@
+spec_version: "0.1.0"
+name: ctf-cryptanalysis-agent
+version: 0.1.0
+description: "AI agent that solves CTF cryptography challenges — hex, Base64, XOR, Caesar, and flag extraction."
+model:
+  preferred: anthropic:claude-sonnet-4-5-20250929
+skills:
+  - hex-decoder
+  - base64-analyzer
+  - xor-cracker
+  - flag-extractor
+  - cipher-identifier
+tools: [cli, read, write]
+runtime:
+  max_turns: 50
+  timeout: 120
+tags:
+  - ctf
+  - cryptography
+  - security
