@@ -37,3 +37,9 @@ Interactive mode:
 ## Notes
 - `gitclaw --env .env` is not dotenv loading.
 - If one-shot mode prints only a banner in your environment, use interactive mode for the demo.
+
+## Integrations & Adapters
+Based on the GitAgent Hackathon guidelines, this agent is fully compatible with:
+- **GitAgent CLI**: For validation and packaging.
+- **Lyzr Studio Adapter**: Can be deployed to Lyzr Open Source Hub.
+- **System-Prompt Export**: Can be run locally via `gitagent export -f system-prompt`.
