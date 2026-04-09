@@ -1,7 +1,7 @@
 ---
 name: cipher-identifier
 description: "Analyzes unknown ciphertext and identifies the most likely classical or modern cipher type."
-allowed-tools: cli, read, write
+allowed-tools: "cli read write"
 ---
 
 # Cipher Identifier Skill

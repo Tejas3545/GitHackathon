@@ -1,7 +1,7 @@
 ---
 name: base64-analyzer
 description: "Identifies and decodes Base64, Base32, and Base58 encoded strings with multi-layer detection."
-allowed-tools: cli, read, write
+allowed-tools: "cli read write"
 ---
 
 # Base64 Analyzer Skill

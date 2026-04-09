@@ -1,7 +1,7 @@
 ---
 name: xor-cracker
 description: "Brute-forces single-byte and multi-byte XOR keys using English frequency analysis to recover plaintext."
-allowed-tools: cli, read, write
+allowed-tools: "cli read write"
 ---
 
 # XOR Cracker Skill

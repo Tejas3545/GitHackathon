@@ -1,7 +1,7 @@
 ---
 name: hex-decoder
 description: "Detects and decodes hexadecimal strings including 0x-prefixed, colon-separated, and raw hex dump formats."
-allowed-tools: cli, read, write
+allowed-tools: "cli read write"
 ---
 
 # Hex Decoder Skill

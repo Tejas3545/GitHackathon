@@ -1,7 +1,7 @@
 ---
 name: flag-extractor
 description: "Scans decoded text for known CTF flag patterns across all major competitions and custom formats."
-allowed-tools: cli, read, write
+allowed-tools: "cli read write"
 ---
 
 # Flag Extractor Skill
